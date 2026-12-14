@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORVIK - North Atlantic Tidal Observatory &amp; Sound Archive</title>
+  <meta name="description" content="Cantilevered over the basalt cliffs of Streymoy, Orvik turns North Atlantic tide, wind, and ocean acoustics into a living coastal observatory.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Boot loader gated strictly on Beat-0 image readiness; hidden immediately in ?screenshot=1 -->
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">ORVIK</span>
+  </div>
+
+  <!-- Minimal bar-free corner header: hidden & inert at p = 0, revealed cleanly on scroll -->
+  <header id="site-header" class="site-header header-dark-ink" inert>
+    <button type="button" id="btn-home" class="brand-mark" aria-label="Return to top">ORVIK</button>
+    <div class="header-actions">
+      <button type="button" class="btn-ghost" data-open-modal="modal-sound">Listen</button>
+      <button type="button" class="btn-solid" data-open-modal="modal-visit">Visit</button>
+    </div>
+  </header>
+
+  <!-- Fixed 4K multi-plane stage -->
+  <main id="parallax-stage" class="parallax-stage" aria-label="Orvik coastal observatory visual tour">
+    <div id="stage-frame" class="stage-frame">
+
+      <!-- SCENE 1: Approach from the Basalt Ridge (Opening Cover) -->
+      <section class="scene" id="scene-1" aria-label="Approach from the basalt ridge">
+        <img
+          id="s1-scene"
+          class="layer layer-scene"
+          src="assets/layers/s1-scene-3840.webp"
+          alt="Overcast North Atlantic horizon with misty volcanic sea stacks and coastal headland"
+          width="3840"
+          height="2160"
+          fetchpriority="high"
+        >
+        <!-- Monumental Z-Sandwiched Cover Title behind observatory roofline & basalt headland -->
+        <h1 id="cover-title" class="cover-title" data-qa-label="cover-h1: ORVIK">ORVIK</h1>
+        <img
+          id="s1-mid"
+          class="layer layer-mid"
+          src="assets/layers/s1-mid-3840.webp"
+          alt="Nordic timber and glass coastal observatory perched on dark basalt headland"
+          width="3840"
+          height="2160"
+          fetchpriority="high"
+        >
+        <img
+          id="s1-near"
+          class="layer layer-near"
+          src="assets/layers/s1-near-3840.webp"
+          alt="Close-up wet basalt ridge boulders and coastal sea grass along the foreground"
+          width="3840"
+          height="2160"
+          fetchpriority="high"
+        >
+      </section>
+
+      <!-- SCENE 2: The Glass Horizon Gallery (Window Aperture Split) -->
+      <section class="scene" id="scene-2" aria-label="The glass horizon gallery">
+        <img
+          id="s2-scene"
+          class="layer layer-scene"
+          src="assets/layers/s2-scene-3840.webp"
+          alt="Open North Atlantic swells and distant volcanic sea arch under silver overcast sky"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s2-near"
+          class="layer layer-mid"
+          src="assets/layers/s2-near-3840.webp"
+          alt="Board-formed concrete and anodized steel panoramic gallery window aperture"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s2-mid"
+          class="layer layer-near"
+          src="assets/layers/s2-mid-3840.webp"
+          alt="Basalt gallery bench and brushed-bronze hydrophone listening console"
+          width="3840"
+          height="2160"
+        >
+      </section>
+
+      <!-- SCENE 3: The Tidal Acoustic Well -->
+      <section class="scene" id="scene-3" aria-label="The tidal acoustic well">
+        <img
+          id="s3-scene"
+          class="layer layer-scene"
+          src="assets/layers/s3-scene-3840.webp"
+          alt="Subterranean concrete tidal acoustic chamber with circular seawater pool and ceiling oculus"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s3-mid"
+          class="layer layer-mid"
+          src="assets/layers/s3-mid-3840.webp"
+          alt="Brushed-bronze tidal depth gauge stanchion with suspended circular resonator ring"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s3-near"
+          class="layer layer-near"
+          src="assets/layers/s3-near-3840.webp"
+          alt="Close-up ribbed dark concrete acoustic wall fin with recessed amber sconce"
+          width="3840"
+          height="2160"
+        >
+      </section>
+
+      <!-- SCENE 4: The Herbarium & Marine Archive -->
+      <section class="scene" id="scene-4" aria-label="The herbarium and marine archive">
+        <img
+          id="s4-scene"
+          class="layer layer-scene"
+          src="assets/layers/s4-scene-3840.webp"
+          alt="Nordic marine herbarium with pale limestone gallery wall and backlit Atlantic kelp vitrines"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s4-mid"
+          class="layer layer-mid"
+          src="assets/layers/s4-mid-3840.webp"
+          alt="Pale oak curation table holding marine specimen jars and brass calipers"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s4-near"
+          class="layer layer-near"
+          src="assets/layers/s4-near-3840.webp"
+          alt="Suspended matte-black architectural pendant lamp and slender glass archive frame"
+          width="3840"
+          height="2160"
+        >
+      </section>
+
+      <!-- SCENE 5: Lantern Dusk Finale -->
+      <section class="scene" id="scene-5" aria-label="Lantern dusk over the North Atlantic">
+        <img
+          id="s5-scene"
+          class="layer layer-scene"
+          src="assets/layers/s5-scene-3840.webp"
+          alt="Twilight blue-hour view of cantilevered concrete observatory glowing warm amber over basalt cliffs"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s5-mid"
+          class="layer layer-mid"
+          src="assets/layers/s5-mid-3840.webp"
+          alt="Dark wet coastal basalt headland outcrop with warm low-level brass pathway bollard"
+          width="3840"
+          height="2160"
+        >
+        <img
+          id="s5-near"
+          class="layer layer-near"
+          src="assets/layers/s5-near-3840.webp"
+          alt="Close-up dark coastal heather silhouettes and basalt parapet corner at dusk"
+          width="3840"
+          height="2160"
+        >
+      </section>
+
+      <!-- ONE-WAY PHYSICAL TRANSITION WIPES -->
+      <img id="w1-pier" class="layer layer-wipe" src="assets/layers/w1-pier-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="w2-lintel" class="layer layer-wipe" src="assets/layers/w2-lintel-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="w3-left" class="layer layer-wipe" src="assets/layers/w3-shutter-left-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="w3-right" class="layer layer-wipe" src="assets/layers/w3-shutter-right-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+      <img id="w4-column" class="layer layer-wipe" src="assets/layers/w4-column-3840.webp" alt="" aria-hidden="true" width="3840" height="2160">
+    </div>
+
+    <!-- EDITORIAL STORY COPY OVERLAYS (positioned inside verified calm negative-space pockets) -->
+    <div class="copy-layer" aria-live="polite">
+      <article id="copy-1" class="story-beat beat-dark beat-top-left" aria-hidden="true">
+        <h2>Built where basalt meets open swell.</h2>
+        <p>Anchored on the western headland of Streymoy, Orvik turns North Atlantic tide, wind, and ocean acoustics into an open coastal observatory.</p>
+      </article>
+
+      <article id="copy-2" class="story-beat beat-dark beat-top-right-window" aria-hidden="true">
+        <h2>Sixteen meters of uninterrupted sea air.</h2>
+        <p>Triple-glazed storm glass frames the shifting weather line from a daylight-calibrated concrete hall overlooking the Faroe sea stacks.</p>
+      </article>
+
+      <article id="copy-3" class="story-beat beat-light beat-mid-right" aria-hidden="true">
+        <h2>Every wave recorded forty meters down.</h2>
+        <p>Twelve submerged bronze hydrophones capture sub-surface swell pressure, shifting kelp beds, and distant North Atlantic whale passages live.</p>
+      </article>
+
+      <article id="copy-4" class="story-beat beat-dark beat-mid-left" aria-hidden="true">
+        <h2>Four hundred coastal species pressed in glass.</h2>
+        <p>Botanists and oceanographers catalog sea-cliff flora, tidal algae, and sediment cores year-round, keeping every vitrine open for public study.</p>
+      </article>
+
+      <article id="copy-5" class="story-beat beat-light beat-finale-center" aria-hidden="true">
+        <h2>Stand at the edge of the tide.</h2>
+        <p>Open daily April through October on the western headland of Streymoy. Entry is free for researchers, listeners, and coastal travelers.</p>
+        <div class="finale-actions">
+          <button type="button" class="btn-amber" data-open-modal="modal-visit">Plan a visit</button>
+          <button type="button" class="btn-outline-light" data-open-modal="modal-sound">Open sound archive</button>
+        </div>
+        <address class="finale-address">Orvik Headland, FO-175 Streymoy, Faroe Islands</address>
+      </article>
+    </div>
+  </main>
+
+  <!-- Scroll-height track driving reversible 0..1 progress -->
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- MODAL 1: Plan a Visit -->
+  <dialog id="modal-visit" class="orvik-dialog" aria-labelledby="visit-title">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <h2 id="visit-title">Plan a coastal visit</h2>
+        <button type="button" class="dialog-close" data-close-modal aria-label="Close dialog">Close</button>
+      </div>
+      <div class="dialog-grid">
+        <div class="dialog-info">
+          <h3>Seasonal hours</h3>
+          <p>April 1 to October 31, open daily from 09:00 to 20:00 WET. Winter researcher residencies run by appointment.</p>
+          <h3>Getting to Streymoy</h3>
+          <p>Direct coastal shuttle from Torshavn harbor departs at 09:30 and 13:30. Coordinates: 62.0942 N, 7.1184 W.</p>
+          <h3>Admission</h3>
+          <p>General entry to the horizon gallery, acoustic well, and marine herbarium is free without tickets.</p>
+        </div>
+        <form id="visit-form" class="dialog-form" novalidate>
+          <h3>Reserve a guided acoustic listening session</h3>
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" required autocomplete="name" placeholder="Signe Lindholm">
+          </label>
+          <label class="field">
+            <span>Email address</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="signe@nordicpress.fo">
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Preferred date</span>
+              <input type="date" name="date" required>
+            </label>
+            <label class="field">
+              <span>Guests</span>
+              <select name="guests">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="4">4 guests</option>
+                <option value="6">Research group (6)</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit" class="btn-amber dialog-submit">Request session pass</button>
+          <p id="visit-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL 2: Live Web Audio Hydrophone Sound Archive -->
+  <dialog id="modal-sound" class="orvik-dialog" aria-labelledby="sound-title">
+    <div class="dialog-shell">
+      <div class="dialog-head">
+        <h2 id="sound-title">North Atlantic hydrophone archive</h2>
+        <button type="button" class="dialog-close" data-close-modal aria-label="Close dialog">Close</button>
+      </div>
+      <p class="dialog-intro">Synthesized live acoustic models tuned to Orvik's submerged bronze sensors. Select a station and start playback to listen.</p>
+
+      <fieldset class="station-switch" aria-label="Hydrophone station">
+        <legend class="sr-only">Choose acoustic channel</legend>
+        <label class="station-option">
+          <input type="radio" name="station" value="well" checked>
+          <span>Tidal well (40 m)</span>
+        </label>
+        <label class="station-option">
+          <input type="radio" name="station" value="arch">
+          <span>Basalt sea arch</span>
+        </label>
+        <label class="station-option">
+          <input type="radio" name="station" value="ridge">
+          <span>Headland wind mast</span>
+        </label>
+      </fieldset>
+
+      <div class="audio-stage">
+        <canvas id="audio-wave" class="audio-wave" width="720" height="148" aria-label="Live acoustic waveform"></canvas>
+        <p id="station-desc" class="station-desc">Low-frequency hydrostatic swell resonance captured at 40 meters beneath the cliff apron.</p>
+      </div>
+
+      <div class="audio-controls">
+        <button type="button" id="btn-audio-toggle" class="btn-amber">Start listening</button>
+        <label class="volume-control">
+          <span>Level</span>
+          <input type="range" id="audio-volume" min="0" max="1" step="0.01" value="0.65">
+        </label>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

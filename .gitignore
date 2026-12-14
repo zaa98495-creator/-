@@ -1,0 +1,12 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Raw intermediate green-screen source images (kept locally, excluded to keep repo lightweight for Gemini App import)
+assets/raw_parts/
+assets/punk/raw_parts/
+assets/source/
+assets/punk/source/
